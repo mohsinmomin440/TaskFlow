@@ -1,0 +1,64 @@
+export const WORKSPACE_ROLES = {
+  OWNER: 'OWNER',
+  ADMIN: 'ADMIN',
+  MEMBER: 'MEMBER',
+};
+
+export const WORKSPACE_ROLE_LIST = Object.values(WORKSPACE_ROLES);
+
+export const INVITABLE_ROLES = [WORKSPACE_ROLES.ADMIN, WORKSPACE_ROLES.MEMBER];
+
+export const TASK_STATUSES = {
+  TODO: 'TODO',
+  IN_PROGRESS: 'IN_PROGRESS',
+  IN_REVIEW: 'IN_REVIEW',
+  COMPLETED: 'COMPLETED',
+};
+
+export const TASK_STATUS_LIST = Object.values(TASK_STATUSES);
+
+export const TASK_PRIORITIES = {
+  LOW: 'LOW',
+  MEDIUM: 'MEDIUM',
+  HIGH: 'HIGH',
+  URGENT: 'URGENT',
+};
+
+export const TASK_PRIORITY_LIST = Object.values(TASK_PRIORITIES);
+
+export const PROJECT_STATUSES = {
+  PLANNING: 'PLANNING',
+  ACTIVE: 'ACTIVE',
+  ON_HOLD: 'ON_HOLD',
+  COMPLETED: 'COMPLETED',
+  ARCHIVED: 'ARCHIVED',
+};
+
+export const PROJECT_STATUS_LIST = Object.values(PROJECT_STATUSES);
+
+export const RECURRENCE_FREQUENCIES = ['NONE', 'DAILY', 'WEEKLY', 'MONTHLY'];
+
+export const INVITATION_STATUSES = {
+  PENDING: 'PENDING',
+  ACCEPTED: 'ACCEPTED',
+  REJECTED: 'REJECTED',
+  EXPIRED: 'EXPIRED',
+  REVOKED: 'REVOKED',
+};
+
+export const NOTIFICATION_TYPES = {
+  TASK_ASSIGNED: 'TASK_ASSIGNED',
+  TASK_COMPLETED: 'TASK_COMPLETED',
+  TASK_DUE_SOON: 'TASK_DUE_SOON',
+  TASK_OVERDUE: 'TASK_OVERDUE',
+  COMMENT_ADDED: 'COMMENT_ADDED',
+  WORKSPACE_INVITE: 'WORKSPACE_INVITE',
+  PROJECT_UPDATED: 'PROJECT_UPDATED',
+};
+
+export const DEFAULT_KANBAN_COLUMNS = [
+  { key: TASK_STATUSES.TODO, label: 'To Do', wipLimit: null },
+  { key: TASK_STATUSES.IN_PROGRESS, label: 'In Progress', wipLimit: null },
+  { key: TASK_STATUSES.IN_REVIEW, label: 'In Review', wipLimit: null },
+  { key: TASK_STATUSES.COMPLETED, label: 'Completed', wipLimit: null },
+];
